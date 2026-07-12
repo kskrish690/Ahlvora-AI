@@ -1,16 +1,23 @@
 import { TestBed } from '@angular/core/testing';
 
-import { Humanizer } from './humanizer';
+import { HumanizerService } from './humanizer';
 
-describe('Humanizer', () => {
-  let service: Humanizer;
+describe('HumanizerService', () => {
+
+  let service: HumanizerService;
 
   beforeEach(() => {
+
     TestBed.configureTestingModule({});
-    service = TestBed.inject(Humanizer);
+
+    service = TestBed.inject(HumanizerService);
+
   });
 
   it('should be created', () => {
+
     expect(service).toBeTruthy();
+
   });
+
 });
