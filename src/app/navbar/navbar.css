@@ -1,0 +1,206 @@
+/* Google Font */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+
+    font-family:Poppins,sans-serif;
+
+}
+
+.navbar{
+
+    background:rgba(12,18,35,.82);
+
+    backdrop-filter:blur(18px);
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+    padding:15px 0;
+
+    transition:.4s;
+
+}
+
+.navbar-brand{
+
+    text-decoration:none;
+
+}
+
+.logo-box{
+
+    width:52px;
+
+    height:52px;
+
+    border-radius:16px;
+
+    background:linear-gradient(135deg,#00D4FF,#5B5CFF);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:24px;
+
+    color:white;
+
+    box-shadow:
+    0 0 25px rgba(0,212,255,.45);
+
+}
+
+.logo-text{
+
+    display:flex;
+
+    flex-direction:column;
+
+    margin-left:14px;
+
+}
+
+.logo-text span{
+
+    color:white;
+
+    font-size:23px;
+
+    font-weight:700;
+
+    line-height:22px;
+
+}
+
+.logo-text small{
+
+    color:#00D4FF;
+
+    letter-spacing:4px;
+
+    font-weight:600;
+
+}
+
+.nav-link{
+
+    color:#d9d9d9!important;
+
+    margin:0 18px;
+
+    font-weight:500;
+
+    transition:.35s;
+
+    position:relative;
+
+}
+
+.nav-link::after{
+
+    content:'';
+
+    position:absolute;
+
+    width:0;
+
+    height:2px;
+
+    background:#00D4FF;
+
+    left:0;
+
+    bottom:-6px;
+
+    transition:.35s;
+
+}
+
+.nav-link:hover{
+
+    color:white!important;
+
+}
+
+.nav-link:hover::after{
+
+    width:100%;
+
+}
+
+.start-btn{
+
+    border:none;
+
+    padding:13px 28px;
+
+    border-radius:40px;
+
+    background:linear-gradient(135deg,#00D4FF,#4F46E5);
+
+    color:white;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.start-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 35px rgba(0,212,255,.45);
+
+}
+
+.navbar-toggler{
+
+    color:white;
+
+    font-size:30px;
+
+    border:none;
+
+}
+
+.navbar-toggler:focus{
+
+    box-shadow:none;
+
+}
+
+@media(max-width:991px){
+
+.navbar-collapse{
+
+    background:#111827;
+
+    margin-top:18px;
+
+    border-radius:15px;
+
+    padding:25px;
+
+}
+
+.nav-link{
+
+    margin:14px 0;
+
+    text-align:center;
+
+}
+
+.start-btn{
+
+    width:100%;
+
+    margin-top:15px;
+
+}
+
+}

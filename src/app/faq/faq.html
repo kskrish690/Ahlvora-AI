@@ -1,0 +1,98 @@
+<section class="faq-page">
+
+
+    <div class="faq-hero">
+
+        <div class="container text-center">
+
+            <span class="faq-badge">
+                ❓ Frequently Asked Questions
+            </span>
+
+
+            <h1>
+                Questions About
+                <span>Ahlvora AI</span>
+            </h1>
+
+
+            <p>
+                Learn how Ahlvora AI works, what technology
+                powers it, and how it improves AI-generated content.
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+
+    <div class="container">
+
+
+        <div class="faq-search">
+
+            <input 
+            type="text"
+            placeholder="Search your question..."
+            [(ngModel)]="searchText">
+
+        </div>
+
+
+
+
+        <div class="faq-container">
+
+
+            <div 
+            class="faq-item"
+            *ngFor="let faq of filteredFaqs(); let i=index">
+
+
+                <button 
+                class="faq-question"
+                (click)="toggleFaq(i)">
+
+
+                    <span>
+                        {{faq.question}}
+                    </span>
+
+
+                    <span class="icon">
+
+                        {{openIndex === i ? '−' : '+'}}
+
+                    </span>
+
+
+                </button>
+
+
+
+
+                <div 
+                class="faq-answer"
+                [class.active]="openIndex === i">
+
+
+                    <p>
+                        {{faq.answer}}
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>

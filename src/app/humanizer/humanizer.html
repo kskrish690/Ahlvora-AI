@@ -1,0 +1,101 @@
+<app-home></app-home>
+
+<section class="tool-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>AI Text Humanizer</h2>
+
+            <p>
+                Transform robotic AI content into natural, human-like writing.
+            </p>
+
+        </div>
+
+        <div class="tool-card">
+
+            <div class="row">
+
+                <!-- INPUT -->
+
+                <div class="col-lg-6">
+
+                    <h5>
+                        AI Generated Text
+                    </h5>
+
+                    <textarea
+                        [(ngModel)]="inputText"
+                        placeholder="Paste your AI generated content here...">
+                    </textarea>
+
+                    <div class="counter">
+
+                        <span>
+                            Words :
+                            {{wordCount}}
+                        </span>
+
+                        <span>
+                            Characters :
+                            {{charCount}}
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <!-- OUTPUT -->
+
+                <div class="col-lg-6">
+
+                    <h5>
+
+                        Humanized Text
+
+                    </h5>
+
+                    <textarea
+                        readonly
+                        [value]="outputText">
+                    </textarea>
+
+<div class="text-center mt-5">
+
+    <button
+        class="humanize-btn"
+        (click)="humanize()"
+        [disabled]="loading">
+
+        <span *ngIf="!loading">
+
+            <i class="bi bi-stars"></i>
+
+            Humanize
+
+        </span>
+
+        <span *ngIf="loading">
+
+            <span class="spinner-border spinner-border-sm"></span>
+
+            Humanizing...
+
+        </span>
+
+    </button>
+
+</div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+</section>

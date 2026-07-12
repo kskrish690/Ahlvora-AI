@@ -1,0 +1,78 @@
+.footer {
+
+  background: #111827;
+  color: #d1d5db;
+  padding: 50px 0 20px;
+
+}
+
+
+.brand {
+
+  color: white;
+  font-weight: 700;
+
+}
+
+
+.footer h5 {
+
+  color: white;
+  margin-bottom: 20px;
+
+}
+
+
+.footer ul {
+
+  list-style: none;
+  padding: 0;
+
+}
+
+
+.footer ul li {
+
+  margin-bottom: 10px;
+
+}
+
+
+.footer a {
+
+  color: #d1d5db;
+  text-decoration: none;
+  transition: 0.3s;
+
+}
+
+
+.footer a:hover {
+
+  color: white;
+
+}
+
+
+.socials {
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+}
+
+
+.footer hr {
+
+  border-color: #374151;
+  margin-top: 35px;
+
+}
+
+
+.copyright {
+
+  font-size: 14px;
+
+}
