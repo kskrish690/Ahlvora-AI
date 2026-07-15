@@ -1,19 +1,19 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Humanizer } from './humanizer';
+import { HumanizerComponent } from './humanizer';
 
-describe('Humanizer', () => {
-  let component: Humanizer;
-  let fixture: ComponentFixture<Humanizer>;
+describe('HumanizerComponent', () => {
+  let component: HumanizerComponent;
+  let fixture: ComponentFixture<HumanizerComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Humanizer],
+      imports: [HumanizerComponent]
     }).compileComponents();
 
-    fixture = TestBed.createComponent(Humanizer);
+    fixture = TestBed.createComponent(HumanizerComponent);
     component = fixture.componentInstance;
-    await fixture.whenStable();
+    fixture.detectChanges();
   });
 
   it('should create', () => {

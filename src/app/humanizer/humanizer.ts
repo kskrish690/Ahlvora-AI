@@ -3,6 +3,7 @@ import { FormsModule } from '@angular/forms';
 import { CommonModule } from '@angular/common';
 import { HumanizerService } from '../services/humanizer';
 import { HomeComponent } from "../home/home";
+import { ChangeDetectorRef } from '@angular/core';
 
 @Component({
   selector: 'app-humanizer',
@@ -21,10 +22,10 @@ export class HumanizerComponent {
   outputText = '';
   loading = false;
 
-constructor(private service: HumanizerService) {
-  this.service.listModels();
-}
-
+constructor(
+  private service: HumanizerService,
+  private cdr: ChangeDetectorRef
+) {}
   
 
   get wordCount(): number {
@@ -37,32 +38,30 @@ constructor(private service: HumanizerService) {
     return this.inputText.length;
   }
 
-  async humanize() {
+async humanize() {
 
-    if (!this.inputText.trim()) {
-      alert('Please enter some text.');
-      return;
-    }
+  const originalText = this.inputText;
 
-    this.loading = true;
+  this.loading = true;
 
-    try {
+  try {
 
-      this.outputText = await this.service.humanize(this.inputText);
+    this.outputText = await this.service.humanize(originalText);
+    this.cdr.detectChanges();
 
-    } catch (error) {
+  } catch (error) {
 
-      console.error('Humanizer Error:', error);
-      alert('Something went wrong while humanizing the text.');
+    console.error('Humanizer Error:', error);
 
-    } finally {
+  } finally {
 
-      this.loading = false;
+    this.loading = false;
+    this.cdr.detectChanges();
 
-    }
 
   }
 
+}
   copyText() {
 
     if (!this.outputText) {
