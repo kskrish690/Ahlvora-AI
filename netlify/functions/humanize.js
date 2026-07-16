@@ -216,7 +216,7 @@ ${text}`
 
         }
       ],
-      temperature: 0.4,
+      temperature: 1.0,
 top_p: 0.9
     });
 
